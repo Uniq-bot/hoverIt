@@ -1,0 +1,45 @@
+import React from 'react'
+import { motion } from 'framer-motion';
+
+const Blocks = ({size=40}) => {
+   const [isHovered, setIsHovered] = React.useState(false);
+    
+    return (
+        <motion.svg 
+            width={size} 
+            height={size} 
+            viewBox="0 0 24 24" 
+            fill="none" 
+            stroke="currentColor" 
+            strokeWidth="1.5" 
+            strokeLinecap="round" 
+            strokeLinejoin="round" 
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
+            className="lucide lucide-blocks-icon lucide-blocks"
+           
+        >
+            <path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2" />
+            <motion.rect 
+                width="8" 
+                height="8" 
+                rx="1"
+                animate={isHovered ? { 
+                    x: [14, 11.5, 14], 
+                    y: [2, 4, 2],
+                    rotate: [0, 45, 0]
+                } : {
+                    x: 14,
+                    y: 2,
+                    rotate: 0
+                }}
+                transition={{ 
+                    duration: isHovered ? 0.85 : 0.3, 
+                    ease: "easeInOut",
+                }}
+            />
+        </motion.svg>
+    )
+}
+
+export default Blocks
