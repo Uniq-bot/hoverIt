@@ -12,7 +12,7 @@ const HeroSection = () => {
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, delay: 0.2 }}
-      className='  text-gray-300 flex flex-col items-center justify-center font-mono text-4xl font-extrabold leading-none tracking-tight text-center'>
+      className='  text-gray-300 flex flex-col items-center justify-center  text-5xl font-extrabold leading-none tracking-tight text-center'>
         <h1 className="">
           Welcome to icon Library
         </h1>
@@ -21,11 +21,11 @@ const HeroSection = () => {
             intent
           </span>
         </h2>
-        <p className='text-sm font-thin mt-2 '>
+        <p className='text-[20px]  mt-2 '>
           Explore our collection of icons,<br /> designed to bring your projects to life.
         </p>
       </motion.div>
-      <div className='flex items-center overflow-hidden justify-center gap-3 text-[11px] font-mono '>
+      <div className='flex items-center overflow-hidden justify-center gap-3 text-[18px]  '>
         <motion.button 
         initial={{y:40}}
         animate={{y:0}}

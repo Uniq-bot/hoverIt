@@ -5,7 +5,7 @@ import FeatureSection from '../components/Home/FeatureSection'
 
 const Home = () => {
   return (
-    <div className='w-full h-screen relative'>
+    <div className='w-full min-h-screen relative'>
         <div className='w-full min-h-screen bg-black/70 relative z-10'>
           <HeroSection />
           <FeatureSection />

@@ -2,6 +2,9 @@ import Alarm from "./Alarm";
 import BookUp from "./BookUp";
 import Blocks from "./Blocks";
 import Bell from "./Bell";
+import Accessibility from "./Accessibility";
+import { label } from "framer-motion/client";
+import { AccessibilityCode } from "./Icon.code/Accessibility.code";
 const ICON_LIST=[
     {
         name:"Alarm",
@@ -22,6 +25,12 @@ const ICON_LIST=[
         name:'Bell',
         component:Bell,
         label:["Bell","Notification","Alert"]
+    },
+    {
+        name: "Accessibility",
+        component:Accessibility,
+        label:['wheelchair', "accessibility"],
+        code:AccessibilityCode
     }
   
 ]
